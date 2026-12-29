@@ -1385,7 +1385,7 @@ async function renderClubBalanceTab(
             <input id="cbk_g_init" type="number" min="0" step="10000" value="0" style="width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line)" />
           </label>
         </div>
-        <div style="display:grid;grid-template-columns:100px 1fr;gap:10px">
+        <div class="mob-stack-grid" style="display:grid;grid-template-columns:100px minmax(0,1fr);gap:10px">
           <label>
             <div class="small" style="font-weight:600;margin-bottom:4px">Значок</div>
             <select id="cbk_g_icon" style="width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--line)">

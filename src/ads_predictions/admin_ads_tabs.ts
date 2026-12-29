@@ -330,7 +330,7 @@ export async function renderAdminAdsTab(ab: HTMLElement, ov: any, _reloadAdmin: 
                 Webhook URL для настроек Linkni:<br>
                 <code style="user-select:all;word-break:break-all">${e(lnk.webhookUrl || '/webhook')}</code>
               </div>
-              <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px;text-align:center;background:var(--soft);padding:8px;border-radius:8px;margin-bottom:10px;font-variant-numeric:tabular-nums">
+              <div class="mob-stack-grid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;text-align:center;background:var(--soft);padding:8px;border-radius:8px;margin-bottom:10px;font-variant-numeric:tabular-nums">
                 <div><div class="small muted">Спонсоры Linkni</div><b>${lnk.sponsorCompleted || 0} (${fmtEuro(lnk.sponsorEur || 0)})</b></div>
                 <div><div class="small muted">Прогнозы Linkni</div><b>${lnk.predictionsCompleted || 0} (${lnk.predictionsCoins || 0} мон.)</b></div>
               </div>

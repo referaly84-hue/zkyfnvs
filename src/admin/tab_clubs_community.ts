@@ -1620,7 +1620,7 @@ export async function renderAdminClubsCommunityTab(rt: AdminTabRuntime): Promise
 
       <div id="bm_bindings_box"></div>
 
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-bottom:12px;align-items:start">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;margin-bottom:12px;align-items:start">
         <div class="panel">
           <h3 style="margin:0 0 10px;font-size:16px">📨 Написать сообщение</h3>
           <div class="small muted" style="margin-bottom:6px">Кому отправить:</div>

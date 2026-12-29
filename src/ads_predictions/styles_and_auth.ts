@@ -773,6 +773,7 @@ export function ensureExtStyles() {
     }
     .pred-coupon-body{
       max-height:54vh;
+      max-height:54dvh;
       overflow-y:auto;
       padding:10px 12px;
       display:flex;

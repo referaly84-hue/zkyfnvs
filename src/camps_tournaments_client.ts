@@ -187,7 +187,7 @@ function ensureCampsStyles() {
     .cmp-seg button{border:0;background:transparent;padding:6px 12px;border-radius:6px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
     .cmp-seg button.on{background:#fff;color:var(--deep);box-shadow:0 1px 3px rgba(0,0,0,0.08)}
     .cmp-modal-bg{position:fixed;inset:0;background:rgba(13,47,33,0.56);z-index:1010;display:flex;align-items:center;justify-content:center;padding:14px}
-    .cmp-modal{background:#fff;border-radius:12px;border:1px solid var(--line);max-width:860px;width:100%;max-height:90vh;overflow:auto;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,0.25)}
+    .cmp-modal{background:#fff;border-radius:12px;border:1px solid var(--line);max-width:860px;width:100%;max-height:90vh;max-height:90dvh;overflow:auto;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,0.25)}
     .cmp-fmt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr));gap:8px;margin-top:6px}
     .cmp-fmt-card{
       text-align:left;

@@ -123,7 +123,7 @@
       '.vrpl-cmodal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:6px}',
       '.vrpl-cmodal h2{margin:0;font:700 17px/1.3 Unbounded,Onest,system-ui,sans-serif;color:#0d2f21;letter-spacing:-.01em}',
       '.vrpl-cmodal-close{',
-        'width:32px;height:32px;border-radius:9px;border:0;',
+        'width:44px;height:44px;border-radius:10px;border:0;',
         'background:#eff4f0;color:#4a5f53;cursor:pointer;',
         'display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;',
         'transition:background-color .14s ease,color .14s ease',

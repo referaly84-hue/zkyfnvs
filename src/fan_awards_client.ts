@@ -136,7 +136,7 @@ function ensureStyles() {
     .fa-ava{width:28px;height:28px;border-radius:50%;object-fit:cover;flex-shrink:0}
 
     .fa-modal-back{position:fixed;inset:0;background:rgba(15,23,42,0.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:14px}
-    .fa-modal{background:#fff;border-radius:16px;width:100%;max-width:480px;max-height:90vh;overflow-y:auto;padding:18px 20px;box-shadow:0 24px 60px rgba(0,0,0,0.3);display:flex;flex-direction:column;gap:12px}
+    .fa-modal{background:#fff;border-radius:16px;width:100%;max-width:480px;max-height:90vh;max-height:90dvh;overflow-y:auto;padding:18px 20px;box-shadow:0 24px 60px rgba(0,0,0,0.3);display:flex;flex-direction:column;gap:12px}
     .fa-modal input,.fa-modal textarea,.fa-modal select{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px}
     @media(max-width:1024px),(pointer:coarse){.fa-modal input,.fa-modal textarea,.fa-modal select{font-size:16px !important;min-height:42px}}
   `);

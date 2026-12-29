@@ -515,7 +515,7 @@ async function renderAdminPlatformStatsTab(host: HTMLElement, helpers: Analytics
           `).join("")}
         </div>
 
-        <div style="display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;margin-top:16px;align-items:end">
+        <div class="mob-stack-grid" style="display:grid;grid-template-columns:minmax(min(100%,140px),160px) minmax(0,1fr);gap:12px;margin-top:16px;align-items:end">
           <label class="small" style="font-weight:700;display:flex;flex-direction:column;gap:5px">Год выпуска
             <input type="number" id="aw_wr_year" min="2024" max="2035" value="${Number(wCfg.year || new Date().getFullYear())}">
           </label>
@@ -714,7 +714,7 @@ async function renderAdminPlatformStatsTab(host: HTMLElement, helpers: Analytics
 
         <div class="aw-card">
           <h3><span>Рассылки и сообщения админа</span></h3>
-          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px">
+          <div class="mob-stack-grid-xs" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px">
             <div style="background:var(--soft);border-radius:10px;padding:12px">
               <div class="small muted">Всего рассылок</div>
               <div style="font:800 22px Unbounded,sans-serif;color:var(--deep);font-variant-numeric:tabular-nums">${fmtNum(data.bot?.broadcastsCount)}</div>
@@ -745,7 +745,7 @@ async function renderAdminPlatformStatsTab(host: HTMLElement, helpers: Analytics
       <div class="aw-grid-2">
         <div class="aw-card">
           <h3><span>База экосистемы</span></h3>
-          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:13.5px;font-variant-numeric:tabular-nums">
+          <div class="mob-stack-grid-xs" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:13.5px;font-variant-numeric:tabular-nums">
             <div style="background:var(--soft);padding:10px;border-radius:8px"><span class="muted small">Клубов</span><div style="font-weight:800;font-size:18px">${fmtNum(data.clubs?.total)}</div></div>
             <div style="background:var(--soft);padding:10px;border-radius:8px"><span class="muted small">Футболистов</span><div style="font-weight:800;font-size:18px">${fmtNum(data.league?.playersTotal)}</div></div>
             <div style="background:var(--soft);padding:10px;border-radius:8px"><span class="muted small">Трансферов / заявок</span><div style="font-weight:800;font-size:18px">${fmtNum(data.league?.transfersTotal)} / ${fmtNum(data.league?.transferRequests)}</div></div>

@@ -148,7 +148,7 @@ function ensureStyles() {
 
     /* Modal */
     .bg-modal-back{position:fixed;inset:0;background:rgba(15,23,42,0.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:14px}
-    .bg-modal{background:#fff;border-radius:16px;width:100%;max-width:600px;max-height:90vh;overflow-y:auto;padding:18px 20px;box-shadow:0 24px 60px rgba(0,0,0,0.3);display:flex;flex-direction:column;gap:12px}
+    .bg-modal{background:#fff;border-radius:16px;width:100%;max-width:600px;max-height:90vh;max-height:90dvh;overflow-y:auto;padding:18px 20px;box-shadow:0 24px 60px rgba(0,0,0,0.3);display:flex;flex-direction:column;gap:12px}
     .bg-modal h3{margin:0;font:800 17px Unbounded,sans-serif;color:var(--ink)}
     .bg-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
     @media(max-width:520px){.bg-field-grid{grid-template-columns:1fr}}

@@ -597,6 +597,7 @@ function ensureMatchTvStyles() {
       max-width: 680px;
       width: 100%;
       max-height: 92vh;
+      max-height: 92dvh;
       overflow-y: auto;
       padding: 18px 20px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);

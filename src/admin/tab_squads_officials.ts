@@ -1806,7 +1806,7 @@ export async function renderAdminSquadsOfficialsTab(rt: AdminTabRuntime): Promis
         return;
       }
 
-      setHtml(cardsWrap, `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px">
+      setHtml(cardsWrap, `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px">
         ${filtered.map((c: any) => {
           const leadList = leadMatchesById[c.id] || [];
           const coList = coMatchesById[c.id] || [];

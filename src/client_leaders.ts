@@ -183,7 +183,7 @@ async function pgLeaders(app: any, reqTab?: any, reqComp?: any) {
         <div class="panel" style="margin-bottom:0;border-top:3px solid ${accent};background:${bg}">
           <div style="font-weight:800;font-size:15px;color:var(--ink)">${title}</div>
           <div class="small muted" style="margin-bottom:10px">${sub}</div>
-          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-variant-numeric:tabular-nums">
+          <div class="mob-stack-grid-xs" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-variant-numeric:tabular-nums">
             <div><div class="small muted">Игроков</div><div style="font:800 18px Unbounded,sans-serif;color:var(--deep)">${b.count}</div></div>
             <div><div class="small muted">Минуты</div><div style="font:800 18px Unbounded,sans-serif;color:var(--deep)">${b.min.toLocaleString('ru-RU')}' <span class="small muted" style="font-weight:600">(${pctMin(b.min)}%)</span></div></div>
             <div><div class="small muted">Голы + пасы</div><div style="font:700 15px Onest,sans-serif;color:var(--ink)">${b.ga} <span class="small muted">(${b.g} г · ${b.a} п)</span></div></div>

@@ -212,7 +212,7 @@ function ensureBonusStyles() {
       display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto;
     }
     .mb-modal{
-      background:#fff;border-radius:14px;max-width:780px;width:100%;max-height:90vh;overflow-y:auto;
+      background:#fff;border-radius:14px;max-width:780px;width:100%;max-height:90vh;max-height:90dvh;overflow-y:auto;
       padding:18px 20px;box-shadow:0 24px 60px rgba(0,0,0,.28);border:1px solid var(--line);
     }
     .mb-lock-banner{

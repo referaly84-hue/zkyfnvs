@@ -346,7 +346,7 @@ export function mountTelegramBindingsWidget(opts: MountTelegramBindingsOptions) 
 
         <div style="margin-top:12px;padding:12px;border:1px dashed #94a3b8;border-radius:10px;background:#f8fafc">
           <div style="font-weight:700;font-size:13px;color:#0f172a;margin-bottom:8px">Добавить свою команду</div>
-          <div style="display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:8px;margin-bottom:8px">
+          <div class="mob-stack-grid" style="display:grid;grid-template-columns:minmax(min(100%,150px),220px) minmax(0,1fr);gap:8px;margin-bottom:8px">
             <div>
               <label class="small muted" style="display:block;margin-bottom:3px">Команда (латиница, без /)</label>
               <input type="text" maxlength="32" data-tgb-new="command" value="${esc(st!.newCmdName)}" placeholder="rules" style="width:100%;font-family:ui-monospace,Consolas,monospace">
@@ -528,7 +528,7 @@ export function mountTelegramBindingsWidget(opts: MountTelegramBindingsOptions) 
             </div>
           </div>
 
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding-top:10px;border-top:1px solid var(--line, #e2e8f0)">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;padding-top:10px;border-top:1px solid var(--line, #e2e8f0)">
             <div style="padding:10px 12px;border:1px solid #e2e8f0;border-radius:10px;background:#f8fafc">
               <div style="font-weight:700;font-size:12.5px;color:#0f172a;margin-bottom:4px">Webhook (куда Telegram шлёт сообщения)</div>
               ${hasWebhook ? `
